@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "104442113833",
+    "project_id": "okul-yonetim-sistemi-2d12d",
+    "storage_bucket": "okul-yonetim-sistemi-2d12d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104442113833:android:41a53c571be8519c7c1138",
+        "android_client_info": {
+          "package_name": "com.example.odev_sistemi_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLJotaghxRqrrooQIvyYP2KZ13mLNmlKI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
